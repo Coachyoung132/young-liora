@@ -42,5 +42,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "johndoe@gmail.com": {
+    "fullName": "Aderoju John",
+    "email": "johndoe@gmail.com",
+    "country": "NG",
+    "phone": "08104915523",
+    "passwordSalt": "cfa77954e555d010a37c57afde643045",
+    "passwordHash": "5333f42ba915b83c7a663b470b2e9a6669298b2891580d4ccfec4df7f2e8bdb8134096525888a2ebfffb70fc6e134c9b4998813ab35ea26e0eaa0c7abafe9f3d",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:23:18.358Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

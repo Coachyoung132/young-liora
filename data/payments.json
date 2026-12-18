@@ -1,1 +1,25 @@
-{}
+{
+  "payments": [
+    {
+      "id": "PAY-PAGA-3b278f36a4640504a1919a9f",
+      "customerName": "Alsosis oskssb",
+      "email": "ovpo@gmail.com",
+      "phone": "09068168978",
+      "packageId": "business",
+      "packageName": "Business",
+      "amount": 100,
+      "amountKobo": 10000,
+      "method": "paga",
+      "reference": "lp_1797586819240_3cc7c70854",
+      "provider": "movantra",
+      "status": "pending",
+      "statusTokenHash": "bc740b04522489ae0d85f4304a90bb05c39a3aba27f71368cf3d4ef59cf7fb9b",
+      "createdAt": "2026-12-18T09:40:20.354Z",
+      "processedAt": null,
+      "pofPass": null,
+      "pofGeneratedAt": null,
+      "pofUsed": false,
+      "pofUsedAt": null
+    }
+  ]
+}

@@ -15,5 +15,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "redaxus00@gmail.com": {
+    "fullName": "Tunmise Similoluwa Wisdom",
+    "email": "redaxus00@gmail.com",
+    "country": "NG",
+    "phone": "07044121844",
+    "passwordSalt": "e54f01e562e366f29e1f6c4c52565de4",
+    "passwordHash": "920e624b8365a48e5305ded6a036c3d2774f852ea7590570bec40f31d1e2771adadf6572f97d409fc134594e14c5ad27270d9bd8e5a43addc4a8e9afd02f0e7b",
+    "profileImage": "",
+    "createdAt": "2026-12-18T15:16:46.835Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

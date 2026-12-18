@@ -59,5 +59,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ajamiualabi@gmail.com": {
+    "fullName": "Olalekan Ade",
+    "email": "ajamiualabi@gmail.com",
+    "country": "NG",
+    "phone": "08100317444",
+    "passwordSalt": "c14d6041560d7201d91157617116923c",
+    "passwordHash": "96105c9c41bfeb95e4d513b5e865663e06b9f399b1da78b9c2df34869a56487945380816e1ad7c6d9c721c9dcc3e98c28a650cf55991b670743694fece365df3",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:25:27.582Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

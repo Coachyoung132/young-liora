@@ -1,1 +1,19 @@
-{}
+{
+  "ovpo@gmail.com": {
+    "fullName": "Alsosis oskssb",
+    "email": "ovpo@gmail.com",
+    "country": "NG",
+    "phone": "09068168978",
+    "passwordSalt": "3293c27d3412b159090e337e9ed0810f",
+    "passwordHash": "e666ae1c0196378c2170f642a2c80c7f857b1aa240f2eaad84cb18234003dd3298cb5e5e4e07545bc4a38bb240ea7f1a3cb3e4e19ab7278aded62ab2ee04c35f",
+    "profileImage": "",
+    "createdAt": "2026-12-18T09:40:14.872Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
+  }
+}

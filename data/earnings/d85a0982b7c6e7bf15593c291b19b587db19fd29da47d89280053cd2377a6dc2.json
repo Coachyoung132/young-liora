@@ -1,0 +1,192 @@
+{
+  "email": "emediongokona@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 3500,
+    "video": 2428.91,
+    "total": 5928.91
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-urban-chic:1797418310781",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:51:52.268Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797418315773",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:51:56.404Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797418322995",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:52:03.952Z"
+    },
+    {
+      "id": "product-recommendation-brand-rolex:1797418327993",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:52:08.947Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1797418336684",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:52:17.840Z"
+    },
+    {
+      "id": "amazon:brand-amazon-2026-12-16",
+      "type": "video",
+      "amount": 250.77,
+      "requestedAmount": 250.77,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:18.403Z"
+    },
+    {
+      "id": "bath-trends:brand-bath-trends-2026-12-16",
+      "type": "video",
+      "amount": 260.88,
+      "requestedAmount": 260.88,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:28.669Z"
+    },
+    {
+      "id": "annibale-colombo:brand-annibale-colombo-2026-12-16",
+      "type": "video",
+      "amount": 307.08,
+      "requestedAmount": 307.08,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:37.606Z"
+    },
+    {
+      "id": "asus:brand-asus-2026-12-16",
+      "type": "video",
+      "amount": 485.69,
+      "requestedAmount": 485.69,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:46.603Z"
+    },
+    {
+      "id": "apple:brand-apple-2026-12-16",
+      "type": "video",
+      "amount": 357.67,
+      "requestedAmount": 357.67,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:53:55.990Z"
+    },
+    {
+      "id": "attitude:brand-attitude-2026-12-16",
+      "type": "video",
+      "amount": 87.90999999999985,
+      "requestedAmount": 481.22,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T10:54:04.835Z"
+    },
+    {
+      "id": "product-recommendation-brand-urban-chic:1797507758186",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:42:39.242Z"
+    },
+    {
+      "id": "product-recommendation-brand-samsung:1797507765465",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:42:46.251Z"
+    },
+    {
+      "id": "product-recommendation-brand-apple:1797507774181",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:42:55.305Z"
+    },
+    {
+      "id": "product-recommendation-brand-oppo:1797507781245",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:43:03.286Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797507786445",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:43:07.090Z"
+    },
+    {
+      "id": "chrysler:brand-chrysler-2026-12-17",
+      "type": "video",
+      "amount": 343.69,
+      "requestedAmount": 343.69,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:44:08.029Z"
+    },
+    {
+      "id": "asus:brand-asus-2026-12-17",
+      "type": "video",
+      "amount": 335.22,
+      "requestedAmount": 335.22,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-17T11:44:20.791Z"
+    }
+  ],
+  "updatedAt": "2026-12-17T11:44:20.791Z"
+}

@@ -1,0 +1,72 @@
+{
+  "email": "polas@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 3500,
+    "video": 0,
+    "total": 3500
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-realme:1797271385011",
+      "type": "leisure",
+      "amount": 2500,
+      "requestedAmount": 2500,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:03:05.999Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797271762331",
+      "type": "leisure",
+      "amount": 1000,
+      "requestedAmount": 2500,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:09:22.999Z"
+    },
+    {
+      "id": "product-recommendation-brand-off-white:1797271796710",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 2500,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:09:57.361Z"
+    },
+    {
+      "id": "product-recommendation-brand-fashion-shades:1797271807218",
+      "type": "leisure",
+      "amount": 0,
+      "requestedAmount": 2500,
+      "capped": true,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:10:07.995Z"
+    },
+    {
+      "id": "amazon:brand-amazon-2026-12-14",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 9431.55,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-14T18:10:27.505Z"
+    },
+    {
+      "id": "annibale-colombo:brand-annibale-colombo-2026-12-14",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 4955.99,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-14T20:37:26.376Z"
+    }
+  ],
+  "updatedAt": "2026-12-14T20:37:26.376Z"
+}

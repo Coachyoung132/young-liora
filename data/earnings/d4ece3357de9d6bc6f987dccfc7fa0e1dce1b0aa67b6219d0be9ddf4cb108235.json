@@ -1,0 +1,28 @@
+{
+  "email": "oliverdaniel7299@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 81600,
+    "video": 0,
+    "total": 81600
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796501944554",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:19:12.970Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796502042456",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:20:51.915Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:20:51.915Z"
+}

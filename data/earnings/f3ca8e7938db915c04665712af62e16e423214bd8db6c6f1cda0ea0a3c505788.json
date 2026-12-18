@@ -1,0 +1,76 @@
+{
+  "email": "hardeyshinarh@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 93568,
+    "video": 18934.690000000002,
+    "total": 112502.69
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796503122607",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796503156470",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796503178143",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796503207329",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796503227962",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:00:12.812Z"
+    },
+    {
+      "id": "moniepoint:770d3ba4-8e13-478d-8d8b-88b144fbca06",
+      "type": "video",
+      "amount": 6311.27,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:02:55.578Z"
+    },
+    {
+      "id": "palmpay:55fbf9c1-c1d9-466a-9c87-0aac3aed76dc",
+      "type": "video",
+      "amount": 6630.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:12:15.737Z"
+    },
+    {
+      "id": "indomie:fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
+      "type": "video",
+      "amount": 5993.33,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:12:15.737Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T21:12:15.737Z"
+}

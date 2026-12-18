@@ -1,0 +1,52 @@
+{
+  "email": "ama@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 8978,
+    "video": 13146.27,
+    "total": 22124.27
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797198664139",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-13T21:51:25.053Z"
+    },
+    {
+      "id": "product-recommendation-brand-realme:1797220995426",
+      "type": "leisure",
+      "amount": 2500,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T04:03:30.916Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797221005207",
+      "type": "leisure",
+      "amount": 2500,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-14T04:03:30.916Z"
+    },
+    {
+      "id": "access-bank:commons-access-bank-2026-12-14",
+      "type": "video",
+      "amount": 5751.21,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-14T05:07:33.729Z"
+    },
+    {
+      "id": "amazon:brand-amazon-2026-12-14",
+      "type": "video",
+      "amount": 7395.06,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-14T05:36:38.607Z"
+    }
+  ],
+  "updatedAt": "2026-12-14T05:36:38.607Z"
+}

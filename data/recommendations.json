@@ -1,0 +1,56 @@
+{
+  "creator-3": {
+    "creatorId": "creator-3",
+    "creatorName": "Two Glazzes",
+    "products": [
+      {
+        "name": "SMART SCREEN",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-1.jpg"
+      },
+      {
+        "name": "META GLASS",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-3-f253120b-6a1c-439b-a65c-b365676ecd53-product-2.jpg"
+      }
+    ],
+    "reward": 4927,
+    "updatedAt": "2026-12-06T09:55:32.790Z"
+  },
+  "creator-4": {
+    "creatorId": "creator-4",
+    "creatorName": "Smart BM",
+    "products": [
+      {
+        "name": "SOLAR GENERATOR",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-1.jpg"
+      },
+      {
+        "name": "DEEP CYCLE SER",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-4-82914377-6af6-48c0-8080-159b035e46b1-product-2.jpg"
+      }
+    ],
+    "reward": 3089,
+    "updatedAt": "2026-12-06T09:57:15.467Z"
+  },
+  "creator-1": {
+    "creatorId": "creator-1",
+    "creatorName": "Mr Babs",
+    "products": [
+      {
+        "name": "SOYA OIL",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-1.jpg"
+      },
+      {
+        "name": "INSTANT NOODLES",
+        "image": "https://raw.githubusercontent.com/bizmedia1/bigbizlioradash/main/uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-1-b425903e-6712-4ccd-86e6-43b6dcf67b42-product-2.jpg"
+      }
+    ],
+    "reward": 3978,
+    "updatedAt": "2026-12-06T09:59:00.887Z"
+  }
+}

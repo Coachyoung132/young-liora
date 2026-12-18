@@ -1,0 +1,108 @@
+{
+  "email": "okoyechristabel915@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 122306,
+    "video": 0,
+    "total": 122306
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796501564839",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:15:00.535Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796501580447",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:15:00.535Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796547539411",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:03:15.583Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796547554657",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:03:15.583Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796547576753",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:03:15.583Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796547590770",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-06T09:03:15.583Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796634045161",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T13:47:30.146Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796634057910",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T13:47:30.146Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796634080729",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-07T13:47:30.146Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796731093237",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T12:10:01.892Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796731101241",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T12:10:01.892Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796731109403",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T12:10:01.892Z"
+    }
+  ],
+  "updatedAt": "2026-12-08T12:10:01.892Z"
+}

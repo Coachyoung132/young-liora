@@ -1,0 +1,76 @@
+{
+  "email": "danielomoyele00@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 93568,
+    "video": 23805.36,
+    "total": 117373.36
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796502876197",
+      "type": "leisure",
+      "amount": 4750,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:35:46.012Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796502887399",
+      "type": "leisure",
+      "amount": 76850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:35:46.012Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796502899385",
+      "type": "leisure",
+      "amount": 3780,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:35:46.012Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796502913954",
+      "type": "leisure",
+      "amount": 3950,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:35:46.012Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796502927749",
+      "type": "leisure",
+      "amount": 4238,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:35:46.012Z"
+    },
+    {
+      "id": "moniepoint:770d3ba4-8e13-478d-8d8b-88b144fbca06",
+      "type": "video",
+      "amount": 6707.13,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:39:47.771Z"
+    },
+    {
+      "id": "chowdeck:73a96e50-ef0f-4049-af77-ba853f64a255",
+      "type": "video",
+      "amount": 9002.97,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:39:47.771Z"
+    },
+    {
+      "id": "chowdeck:c3ce7e16-36e0-432a-9417-5fd1ef25a94e",
+      "type": "video",
+      "amount": 8095.26,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T20:41:32.591Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T20:41:32.591Z"
+}

@@ -1,0 +1,44 @@
+{
+  "email": "pstrickalex@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11994,
+    "video": 8510.98,
+    "total": 20504.98
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796709969960",
+      "type": "leisure",
+      "amount": 3978,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T06:14:33.655Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796709994574",
+      "type": "leisure",
+      "amount": 4927,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T06:14:33.655Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796710012649",
+      "type": "leisure",
+      "amount": 3089,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-08T06:14:33.655Z"
+    },
+    {
+      "id": "indomie:fe14dda4-adcd-428f-868d-fb1f75c8ea2a",
+      "type": "video",
+      "amount": 8510.98,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T06:16:23.088Z"
+    }
+  ],
+  "updatedAt": "2026-12-08T06:16:23.088Z"
+}

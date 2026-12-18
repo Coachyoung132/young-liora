@@ -1,0 +1,122 @@
+{
+  "email": "donaldhack83@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 1750,
+    "video": 1750,
+    "total": 3500
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-brand-urban-chic:1797423354664",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:15:57.798Z"
+    },
+    {
+      "id": "product-recommendation-brand-chrysler:1797423364436",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:16:06.575Z"
+    },
+    {
+      "id": "product-recommendation-brand-dodge:1797423368576",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:16:10.278Z"
+    },
+    {
+      "id": "product-recommendation-brand-rolex:1797423373238",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:16:15.654Z"
+    },
+    {
+      "id": "product-recommendation-brand-vivo:1797423378208",
+      "type": "leisure",
+      "amount": 350,
+      "requestedAmount": 350,
+      "capped": false,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:16:20.002Z"
+    },
+    {
+      "id": "apple:brand-apple-2026-12-16",
+      "type": "video",
+      "amount": 372.13,
+      "requestedAmount": 372.13,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:16:57.806Z"
+    },
+    {
+      "id": "kawasaki:brand-kawasaki-2026-12-16",
+      "type": "video",
+      "amount": 468.65,
+      "requestedAmount": 468.65,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:17:51.738Z"
+    },
+    {
+      "id": "nike:brand-nike-2026-12-16",
+      "type": "video",
+      "amount": 269.92,
+      "requestedAmount": 269.92,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:18:00.427Z"
+    },
+    {
+      "id": "samsung:brand-samsung-2026-12-16",
+      "type": "video",
+      "amount": 487.97,
+      "requestedAmount": 487.97,
+      "capped": false,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:18:27.949Z"
+    },
+    {
+      "id": "snaptech:brand-snaptech-2026-12-16",
+      "type": "video",
+      "amount": 151.32999999999993,
+      "requestedAmount": 446.33,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:18:39.208Z"
+    },
+    {
+      "id": "rolex:brand-rolex-2026-12-16",
+      "type": "video",
+      "amount": 0,
+      "requestedAmount": 346.79,
+      "capped": true,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-16T12:18:48.785Z"
+    }
+  ],
+  "updatedAt": "2026-12-16T12:18:48.785Z"
+}

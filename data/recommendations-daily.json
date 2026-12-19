@@ -1,6 +1,87 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "reward": 350,
-  "recommendations": {},
-  "updatedAt": "2026-12-18T00:53:21.394Z"
+  "recommendations": {
+    "brand-fashion-shades": {
+      "creatorId": "brand-fashion-shades",
+      "creatorName": "Fashion Shades",
+      "profileImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Black Sun Glasses",
+          "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+        },
+        {
+          "name": "Classic Sun Glasses",
+          "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-annibale-colombo": {
+      "creatorId": "brand-annibale-colombo",
+      "creatorName": "Annibale Colombo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Annibale Colombo Bed",
+          "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+        },
+        {
+          "name": "Annibale Colombo Sofa",
+          "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-off-white": {
+      "creatorId": "brand-off-white",
+      "creatorName": "Off White",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Sports Sneakers Off White & Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+        },
+        {
+          "name": "Sports Sneakers Off White Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-vivo": {
+      "creatorId": "brand-vivo",
+      "creatorName": "Vivo",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Vivo S1",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp"
+        },
+        {
+          "name": "Vivo V9",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-nike": {
+      "creatorId": "brand-nike",
+      "creatorName": "Nike",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Nike Air Jordan 1 Red And Black",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
+        },
+        {
+          "name": "Nike Baseball Cleats",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp"
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-19T09:29:31.451Z"
 }

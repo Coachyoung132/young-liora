@@ -1,55 +1,7 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "reward": 350,
   "recommendations": {
-    "brand-fashion-shades": {
-      "creatorId": "brand-fashion-shades",
-      "creatorName": "Fashion Shades",
-      "profileImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Black Sun Glasses",
-          "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
-        },
-        {
-          "name": "Classic Sun Glasses",
-          "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-annibale-colombo": {
-      "creatorId": "brand-annibale-colombo",
-      "creatorName": "Annibale Colombo",
-      "profileImage": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Annibale Colombo Bed",
-          "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
-        },
-        {
-          "name": "Annibale Colombo Sofa",
-          "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
-        }
-      ]
-    },
-    "brand-off-white": {
-      "creatorId": "brand-off-white",
-      "creatorName": "Off White",
-      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
-      "reward": 350,
-      "products": [
-        {
-          "name": "Sports Sneakers Off White & Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
-        },
-        {
-          "name": "Sports Sneakers Off White Red",
-          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
-        }
-      ]
-    },
     "brand-vivo": {
       "creatorId": "brand-vivo",
       "creatorName": "Vivo",
@@ -81,7 +33,55 @@
           "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp"
         }
       ]
+    },
+    "brand-samsung": {
+      "creatorId": "brand-samsung",
+      "creatorName": "Samsung",
+      "profileImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Samsung Galaxy S7",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
+        },
+        {
+          "name": "Samsung Galaxy S8",
+          "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-off-white": {
+      "creatorId": "brand-off-white",
+      "creatorName": "Off White",
+      "profileImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Sports Sneakers Off White & Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+        },
+        {
+          "name": "Sports Sneakers Off White Red",
+          "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
+        }
+      ]
+    },
+    "brand-dodge": {
+      "creatorId": "brand-dodge",
+      "creatorName": "Dodge",
+      "profileImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+      "reward": 350,
+      "products": [
+        {
+          "name": "Charger SXT RWD",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
+        },
+        {
+          "name": "Dodge Hornet GT Plus",
+          "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-19T09:29:31.451Z"
+  "updatedAt": "2026-12-20T05:24:50.624Z"
 }

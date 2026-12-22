@@ -96,5 +96,22 @@
     "activationAmount": 100,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "mudasiruquadry@live.com": {
+    "fullName": "Olalekan Kenny",
+    "email": "mudasiruquadry@live.com",
+    "country": "NG",
+    "phone": "08100317444",
+    "passwordSalt": "9d12a3a07bd74356bcc4566b6ba8c5e3",
+    "passwordHash": "94bac425c0104768b266476904c6f47e3aed2f3eb404338465d7f18e5330b2134cf6508d6112eb1bbca094752959c2eb339bdefe0f5581932ddb54641a743849",
+    "profileImage": "",
+    "createdAt": "2026-12-22T18:02:27.740Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

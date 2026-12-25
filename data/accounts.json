@@ -1027,5 +1027,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "maryobafemi01@gmail.com": {
+    "fullName": "Obafemi Olufunmilayo",
+    "email": "maryobafemi01@gmail.com",
+    "country": "NG",
+    "phone": "09068639919",
+    "passwordSalt": "8453d674de9acb3ebd7fb4ed3e2edb10",
+    "passwordHash": "e0fc6d4359f85b1abd0a62c5602415c04bcba2f75b857ab63ef5609c5e984e5a9fe073e514a3b01b4f5e9b567541350250e6861bccfe1c400638eeba7a873ed9",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:33:55.247Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

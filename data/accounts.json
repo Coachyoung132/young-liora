@@ -191,5 +191,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "muniratgidado508@gmail.com": {
+    "fullName": "Munirat Gidado",
+    "email": "muniratgidado508@gmail.com",
+    "country": "NG",
+    "phone": "08031748600",
+    "passwordSalt": "c8f8c5b77b601cac66c30e788d5c3ae8",
+    "passwordHash": "38d2d587c593dbe4a6e3ba3c78d401efa5593dbbfc42633258bc38621dc1bbb5c14324d616b708f93b24b198355a5c53d766d71d8ebc5cc4729c31aeefbfbb76",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:00:22.762Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

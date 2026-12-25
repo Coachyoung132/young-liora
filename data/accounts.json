@@ -1010,5 +1010,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "basseysupreme48@gmail.com": {
+    "fullName": "Supreme Bassey",
+    "email": "basseysupreme48@gmail.com",
+    "country": "NG",
+    "phone": "07041131433",
+    "passwordSalt": "b9f424bf843acd363c4ffd67e0cdcc5f",
+    "passwordHash": "cbf22181afdd75392c586d1b46031ed2002246b0b89b2aacf6faf7a312033998deb23e5d496a6521df276b10a63110840014eee4e4a2d930fcbfdd667079b430",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:33:18.180Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

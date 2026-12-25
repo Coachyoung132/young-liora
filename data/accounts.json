@@ -959,5 +959,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "emileehembrow132@gmail.com": {
+    "fullName": "Samuel ezeakor",
+    "email": "emileehembrow132@gmail.com",
+    "country": "NG",
+    "phone": "07065897281",
+    "passwordSalt": "442fe3deca45d31ea0886e7ef6c92b47",
+    "passwordHash": "d87b609d8171558088b52217fa500dc20080ce0f8e5d9f11ee094b4481fb3ffd3484b4770d661cec6985f4b3339863dea319e7b54be4cf59f02ecff1b4309273",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:26:41.511Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

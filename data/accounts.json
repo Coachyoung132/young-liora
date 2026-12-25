@@ -633,5 +633,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "facelessgrowth.digital0@gmail.com": {
+    "fullName": "Ndubuisi Precious Chioma",
+    "email": "facelessgrowth.digital0@gmail.com",
+    "country": "NG",
+    "phone": "09157470832",
+    "passwordSalt": "4074ec0da8611b5f37e8dfaaff884a6e",
+    "passwordHash": "a23951b9b7ef69d877e273dbbb562b063aefad150a14fab9f73462433b695b59ed0d658dd9187d1fbe3e8cd954ba38adc7c4f172e4b71e9d4f38625f39219a47",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:05:29.822Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1224,5 +1224,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "dominicvictory391@gmail.com": {
+    "fullName": "Victory Dominica Noah",
+    "email": "dominicvictory391@gmail.com",
+    "country": "NG",
+    "phone": "09049504397",
+    "passwordSalt": "8433b2628c6aa9b2080d26ac3cad965e",
+    "passwordHash": "e2c30061e716acdf27542fb3d6245e1093403c82b2ed4b783442e75dfaecff895de5b77c29ab629c543b8db830b5c5e9e5bc36e9b862aea4e7d713e50d7b3c69",
+    "profileImage": "",
+    "createdAt": "2026-12-25T20:45:08.422Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

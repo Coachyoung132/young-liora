@@ -769,5 +769,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "edwarduchenna158@gmail.com": {
+    "fullName": "Uchenna precious",
+    "email": "edwarduchenna158@gmail.com",
+    "country": "NG",
+    "phone": "07064795702",
+    "passwordSalt": "00481e1220679eaa42b018c1f06c4121",
+    "passwordHash": "f2e2acd7bc327f68a454b8a4c0198d0f05f38ebc3a7e1e8b94f45db21a48b138ea4e92a9fcda70c314ec49b4dadc44476358eaaced1e9bbb7adab0052dac1d7e",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:08:43.035Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

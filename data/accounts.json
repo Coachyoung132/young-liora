@@ -480,5 +480,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "joshuadami53@gmail.com": {
+    "fullName": "Emmanuel Joshua",
+    "email": "joshuadami53@gmail.com",
+    "country": "NG",
+    "phone": "08132700615",
+    "passwordSalt": "d4776617d0d8e958b66cd62709adde41",
+    "passwordHash": "7e2a855bfb62497925b77e3ebb28cb8da2580b38151e0eacad0bfe97666f1c17fdee93bbd9a5543967cae354beebdc87d98cd32b6bbefc88f195ac81e6f4c747",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:02:25.453Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

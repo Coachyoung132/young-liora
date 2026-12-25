@@ -293,5 +293,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "praisegraphics2610@gmail.com": {
+    "fullName": "Onome Praise Oghenemarho",
+    "email": "praisegraphics2610@gmail.com",
+    "country": "NG",
+    "phone": "09159242237",
+    "passwordSalt": "3b3f21667cf6aea9cc2aa6b38c646a70",
+    "passwordHash": "e2d7e7127421ced932c6229cf420cff1a04e027daae0df0676fdde9abb6b1ad5aa99e5e7e31a1f70017b01b2ff6bd7a93aa69f4c1e06db55408af50ffd3a0dd1",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:04.934Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

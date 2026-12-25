@@ -123,5 +123,22 @@
     "activationAmount": 3200,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "olalekanabduluf@gmail.com": {
+    "fullName": "Adeyemi Gold",
+    "email": "olalekanabduluf@gmail.com",
+    "country": "NG",
+    "phone": "08153669855",
+    "passwordSalt": "c8266c0b210d23b48d110186d8f765f0",
+    "passwordHash": "fe253124f4f0ff699f18382f094802a926b882d87d25ede3e090ba1de5cf6c2f54393eaf7abbe9cfd9d2da1fc06765410ad9029640beccdda0a62893f09f77a6",
+    "profileImage": "",
+    "createdAt": "2026-12-25T18:46:29.762Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

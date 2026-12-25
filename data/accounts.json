@@ -847,5 +847,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "godspraise.omotuyi@gmail.com": {
+    "fullName": "Omotuyi God'spraise",
+    "email": "godspraise.omotuyi@gmail.com",
+    "country": "NG",
+    "phone": "07053252403",
+    "passwordSalt": "cb08ab9e88b4f470fbbd81dc341f9c72",
+    "passwordHash": "117b6e97eef09eafaff595b9496d8d04526d47fa065e0f801d48915b6aa2d3b14546b66c16ae4c466506b30a6288e9ec7c34526925284186251475b4ca87bd47",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:21:53.288Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

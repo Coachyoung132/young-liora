@@ -497,5 +497,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "kemitajudeen269@gmail.com": {
+    "fullName": "Tajudeen Oluwakemi",
+    "email": "kemitajudeen269@gmail.com",
+    "country": "NG",
+    "phone": "09138317851",
+    "passwordSalt": "ad2c777c14e5f0ddc950570abbb52672",
+    "passwordHash": "1f25d031461db14409a982d07c9eeef3d39270b7a3586fc972f0cb23d1076c09fc8eb96bc296adae823896cd533f2cc196d97d7a88cd2ec8ddd88c262681e2b3",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:02:37.979Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

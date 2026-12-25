@@ -813,5 +813,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "iborpraise5@gmail.com": {
+    "fullName": "Praise Ibor",
+    "email": "iborpraise5@gmail.com",
+    "country": "NG",
+    "phone": "07089787630",
+    "passwordSalt": "276b0ef9b79551d403eda6b2e9532e67",
+    "passwordHash": "fcad95cadefa57dd4e1fa13fb5ce367aa84ae211d265c9d6caa980e0ec77a205408e5038325937edfef9be48d7a476eaa0b02d2dfedbf2587221f580da7914f4",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:21:01.439Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

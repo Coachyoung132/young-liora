@@ -429,5 +429,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "boluwatifemayegun09@gmail.com": {
+    "fullName": "Mayegun Boluwatife Elizabeth",
+    "email": "boluwatifemayegun09@gmail.com",
+    "country": "NG",
+    "phone": "07038056270",
+    "passwordSalt": "c792b4e651cefd1e35d515e467f7b31c",
+    "passwordHash": "e0e50b6471cbb1dbdd5bcbf7826db554e41a3f86e7d9551eec890f03c86ac9fa8a8e2d10dc13b4169cd1841fa1171aad975ed13f5502670d89809219df93aacd",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:02:00.656Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -864,5 +864,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ajiboyee01@gmail.com": {
+    "fullName": "Ajiboye Eniola",
+    "email": "ajiboyee01@gmail.com",
+    "country": "NG",
+    "phone": "09043233949",
+    "passwordSalt": "f9be5ad3862f12b9055aad61d04ae935",
+    "passwordHash": "799de1942764efd9a8492f075512459d6ea7cadea267fbe0926b5306106042fc9c39ae39464c2c70c2be1f9118b2da37ede712e1a94c012cd96ef449b4eb6d76",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:24:30.863Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

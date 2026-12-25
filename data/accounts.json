@@ -830,5 +830,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "iseoluwatestimony1017@gmail.com": {
+    "fullName": "Olofinlade Iseoluwa Testimony",
+    "email": "iseoluwatestimony1017@gmail.com",
+    "country": "NG",
+    "phone": "08038396208",
+    "passwordSalt": "a85cf0d03a6316372cc881dd45f1721c",
+    "passwordHash": "f5687785b5f4b2c7cd0a49463e33b2f53198228e94fe4a0efc797d1ffe8a7a8e8a9e4c5451a453cb4e8c4e358f3af0f232bff81cd75cc2a325583883b0703ba0",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:21:03.870Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

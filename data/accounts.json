@@ -1061,5 +1061,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "aderemiabdulwaris73@gmail.com": {
+    "fullName": "Aderemi Abdulwaris",
+    "email": "aderemiabdulwaris73@gmail.com",
+    "country": "NG",
+    "phone": "08083380746",
+    "passwordSalt": "dfd09f929a6931068c17c7c510c1211a",
+    "passwordHash": "178068e7be9214a934838c466ae97b4477996c73ba5f837b52c7f71eec2a020306e98f3caf8dab80466bdebe9aa6df4fed1ffc7213ed529bbd9fef5aee2c0bd4",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:37:41.835Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

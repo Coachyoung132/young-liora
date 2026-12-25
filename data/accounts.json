@@ -735,5 +735,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "favourowoicho93@gmail.com": {
+    "fullName": "Owoicho Favour",
+    "email": "favourowoicho93@gmail.com",
+    "country": "NG",
+    "phone": "09150836271",
+    "passwordSalt": "8ef776299fa9a9b580943c7b8d74c5a7",
+    "passwordHash": "0f69f26f9129cec725feba792585c4b5d33e1bc151f6854b82bdb4ef107c28551908e181e6458e3e7f728f76a92d8ea40298a3276aea843535c94572321715eb",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:08:38.246Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1112,5 +1112,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "salauoyinlola92@gmail.com": {
+    "fullName": "Salau Honey",
+    "email": "salauoyinlola92@gmail.com",
+    "country": "NG",
+    "phone": "09074345213",
+    "passwordSalt": "247b53534237d7a2f261f5b064a54cb2",
+    "passwordHash": "5187f5411e6c3128e6070bd8b51a9cd6ba2212f4259fb19e4e44eccf39fc2084d1fbae264dcc7cf4a45332e59d8d970872d1933ee8f6b917dc96ce3e23035229",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:53:05.302Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

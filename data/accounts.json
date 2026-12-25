@@ -463,5 +463,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "salakowaris9@gmail.com": {
+    "fullName": "Salako Waris",
+    "email": "salakowaris9@gmail.com",
+    "country": "NG",
+    "phone": "08104002798",
+    "passwordSalt": "f72811e557fe873eb3b061ae09b43a16",
+    "passwordHash": "47b8d35d4d10d649de794eb3b5fb8b636256ed0f80a93c3ca6e69730c0597ef7b00dd0e9adda2ed7f98f848c578990944d2b995cd36c1c486538be5e6cabac2d",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:02:14.587Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

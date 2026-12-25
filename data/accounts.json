@@ -276,5 +276,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "odedirandemilade19@gmail.com": {
+    "fullName": "Odediran Demilade Roslyn",
+    "email": "odedirandemilade19@gmail.com",
+    "country": "NG",
+    "phone": "08144555526",
+    "passwordSalt": "4aeb36fc0c055ebede8dbbf16b57f6b4",
+    "passwordHash": "a6049eb1074ae7d99c5678aa7a1570fb03be4e1ce7fc7e46cd5112afd6ca99080aef4733e90448efa56228c7aecf3b639f76af86a11597e528b550942a8f7955",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:00:51.242Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

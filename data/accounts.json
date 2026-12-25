@@ -208,5 +208,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "bamigbolaoluwadarasimi2@gmail.com": {
+    "fullName": "Bamigbola Oluwadarasimi",
+    "email": "bamigbolaoluwadarasimi2@gmail.com",
+    "country": "NG",
+    "phone": "90346127799",
+    "passwordSalt": "c0657a3b8cd7115e169537b81129d9ef",
+    "passwordHash": "cc04046cc76e0c7329698f1a2fe5d41bae6e1515c3bbc707df0b9ce9eaf56995f07b1130ff1b6ad5076a1c372005ea3fc9614a4b57d9ca44e2b15ec15f4bd36d",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:00:37.790Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

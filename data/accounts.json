@@ -718,5 +718,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "emma@gmail.com": {
+    "fullName": "Emma ginah",
+    "email": "emma@gmail.com",
+    "country": "UG",
+    "phone": "25675030408",
+    "passwordSalt": "b6954682bdbc14662673847debade358",
+    "passwordHash": "1bb0406461f7276a064bbf3241ccb7412a4ab5bc4f791eeed1f9f23fa048877f0da8d1a1425fbd468c89624ae9f3b3cd4362d3daa12265358015380d98dd3bf7",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:08:33.432Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

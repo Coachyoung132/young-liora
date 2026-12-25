@@ -157,5 +157,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "oluwoletope19@gmail.com": {
+    "fullName": "Oluwole Tope",
+    "email": "oluwoletope19@gmail.com",
+    "country": "NG",
+    "phone": "08133966990",
+    "passwordSalt": "090ade37d30581319a6eadb5c42aa7fb",
+    "passwordHash": "6445b7a93b923e77db3001c0bc17db3c2a949de0a3acfcfe489ef0f28863f6369bf59c4d042a20bb4f94422f022d674d719032aa11cdd6500e828715e9485807",
+    "profileImage": "",
+    "createdAt": "2026-12-25T18:59:55.409Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

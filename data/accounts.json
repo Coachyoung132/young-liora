@@ -1258,5 +1258,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "bodunwamorayo@gmail.com": {
+    "fullName": "Morayo Elizabeth",
+    "email": "bodunwamorayo@gmail.com",
+    "country": "NG",
+    "phone": "09138021774",
+    "passwordSalt": "6cfa90c090e3acdfedffeef3541b3ff0",
+    "passwordHash": "32de3acb8f2265155c1c8ba94eec122b32982eac878617bef58a7e07b28b1968581681292998745a365485121116eba2a410826ff3e06c0e6c02641e494642cd",
+    "profileImage": "",
+    "createdAt": "2026-12-25T21:56:54.052Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

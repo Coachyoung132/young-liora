@@ -650,5 +650,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "joypeter5835@gmail.com": {
+    "fullName": "Joy peter",
+    "email": "joypeter5835@gmail.com",
+    "country": "NG",
+    "phone": "09043649097",
+    "passwordSalt": "7e40883e74354f3e99cf7f5002c4e572",
+    "passwordHash": "6a82dbf6ca41a9c0016c4185f8a353bc81862400aba6bcd1140507e7451465196d22a37d79101ba1b1ef54e31257fc59dfef5aeb3188bd3d3359d9175c55c7d2",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:06:14.648Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1207,5 +1207,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "michelleajibola407@gmail.com": {
+    "fullName": "Michelle Ajibola",
+    "email": "michelleajibola407@gmail.com",
+    "country": "NG",
+    "phone": "08078860826",
+    "passwordSalt": "3a64ee49be06e7d30a948f44277c5b1c",
+    "passwordHash": "bbe4f2f399521c8a3d3d6083f366a6026dc3747579331ccc68288f46841e0f5abe6a48fc2974599cc4849fe37b1098fda706feba0f0eec9f104f3a2c9909eec3",
+    "profileImage": "",
+    "createdAt": "2026-12-25T20:14:59.910Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

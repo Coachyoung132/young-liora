@@ -1044,5 +1044,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "johnsonemmanuel300@gmail.com": {
+    "fullName": "Emmanuel Johnson",
+    "email": "johnsonemmanuel300@gmail.com",
+    "country": "NG",
+    "phone": "09031931663",
+    "passwordSalt": "f126b80d97937df9292d5b9686b642d6",
+    "passwordHash": "b41f5c8bf2d8ec2010b4174155d702ab859626647c3e7a5c7344100cf20ed08809b3b0b635528d2c98033060b828d5ba42a9bd0718ca14aa7575c7e2ecbe2979",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:35:16.146Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

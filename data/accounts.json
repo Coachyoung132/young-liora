@@ -881,5 +881,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "nnakeechinweoke29@gmail.com": {
+    "fullName": "Nnakee Chinweoke Jessica",
+    "email": "nnakeechinweoke29@gmail.com",
+    "country": "NG",
+    "phone": "08123860699",
+    "passwordSalt": "4b444292d9e5859bfa082161d0089bb3",
+    "passwordHash": "cb6845cb1be29e30d12dc55a9bea2e2e7fdac7ffdf53486dff76c05f713bff5419f926b9150b70722acd493fc76ffde524c2852fd56fed3889e63a1f5a1186be",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:24:34.978Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

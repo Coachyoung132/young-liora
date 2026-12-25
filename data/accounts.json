@@ -327,5 +327,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ratedice@icloud.com": {
+    "fullName": "Prosper Asempa Diamond",
+    "email": "ratedice@icloud.com",
+    "country": "GH",
+    "phone": "05404851937",
+    "passwordSalt": "0ef9a408504312df4a71c798ea7dd952",
+    "passwordHash": "9530f97a560406bb5d3de01669fcbdaa1200f33538a147ec682253d5e96f70a530861ab6b490ee8de73c20eaf54f052c26d9d4d354237caddee90a464e7eea1f",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:10.407Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

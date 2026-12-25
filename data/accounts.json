@@ -565,5 +565,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "bussineztime@gmail.com": {
+    "fullName": "Saviour Inyang",
+    "email": "bussineztime@gmail.com",
+    "country": "NG",
+    "phone": "09134224777",
+    "passwordSalt": "90184b112b45329c5f2eeb642a73be88",
+    "passwordHash": "496ba9a0990cb743935a760731480e65116b1562c95e26aa31c2717cf0bb823f667c4d32f6349a8b1e3e46aa43273b00a5d3f1caf2696e7cfb2b7f42fa8163bd",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:03:59.496Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

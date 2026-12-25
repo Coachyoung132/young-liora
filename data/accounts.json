@@ -259,5 +259,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "zenixsmith5@gmail.com": {
+    "fullName": "Daniel Emmanuel",
+    "email": "zenixsmith5@gmail.com",
+    "country": "NG",
+    "phone": "08067735864",
+    "passwordSalt": "5f69b8e18dae0b29c0007015bae1559f",
+    "passwordHash": "92a3a4ee7dc97ad7f738c773619afa42b0e2e51c0bc005344b33ca34ee204bcbfee893f90c6922b4a62fce3a7fb375e23ddce1a7005d03a84d7b2a3ba8f0fc48",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:00:44.594Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

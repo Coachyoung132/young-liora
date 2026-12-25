@@ -548,5 +548,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "piperking310@gmail.com": {
+    "fullName": "Kingsley Chibueze",
+    "email": "piperking310@gmail.com",
+    "country": "NG",
+    "phone": "08088341790",
+    "passwordSalt": "c500d9d662e692ceadd619c1d580f2bd",
+    "passwordHash": "4b9470827b8c4272e5861e5f12c7594a135be11cf3136a323ac852e77f64cef6c4bef95a80ef337e95a896dc98a26de7cc59ed14d3012c7e7759c4fc175e84d9",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:03:47.803Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

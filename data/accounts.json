@@ -701,5 +701,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "precious110d@gmail.com": {
+    "fullName": "Precious Chidozie kelechi",
+    "email": "precious110d@gmail.com",
+    "country": "NG",
+    "phone": "08022152810",
+    "passwordSalt": "f8e71801bd0c5b70dfb913aaf26ead3e",
+    "passwordHash": "6a2ea032a6b8603335ba33b64a1c687805d56f6042728af10df1f9c01d617842ed81f92e214b15874e2fe963e415c76491ba0f8281464254b15da5f4fd6c5647",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:07:42.737Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

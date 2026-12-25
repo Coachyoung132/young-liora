@@ -796,5 +796,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "abdulazeezaishaoyinkan@gmail.coma": {
+    "fullName": "Olaitan Araoluwa",
+    "email": "abdulazeezaishaoyinkan@gmail.coma",
+    "country": "NG",
+    "phone": "07042982648",
+    "passwordSalt": "73ce7d5b40f8f8de903872b5e57e63d2",
+    "passwordHash": "546ea7c44e8c756a87157d8e563bec4d12e2e647843ec0c0d6ef59129c258f01eb8e97b29de7fc9317a75bce329a804f1efe889aa9d0413ac28d5c92bbcd089c",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:17:03.746Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

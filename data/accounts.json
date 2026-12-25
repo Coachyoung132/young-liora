@@ -1078,5 +1078,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "peacemuyiwa0@gmail.com": {
+    "fullName": "Eniola Oluwamuyiwa",
+    "email": "peacemuyiwa0@gmail.com",
+    "country": "NG",
+    "phone": "08125170825",
+    "passwordSalt": "bd1fca8578064fc612ccb4759cf34e4f",
+    "passwordHash": "8195c86f507e6842b415cb1f8d361134e4bbb3562ea91bd7fc4f44021904ac9c21f9c0e85aec8b9e61625c613522f7cab807ce0bd0300ea3223dabd21d266f16",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:42:07.315Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

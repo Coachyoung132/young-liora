@@ -531,5 +531,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "diamondbeauty891@gmail.com": {
+    "fullName": "Chukwudi oluebube Juliet",
+    "email": "diamondbeauty891@gmail.com",
+    "country": "NG",
+    "phone": "07076565036",
+    "passwordSalt": "2e51b3fbb2264bad2200dbde46920deb",
+    "passwordHash": "f2636979079712578d667ce6c29b5b02c7c364bc51f2a36dfb400b584cef1940b7fe49376fd52edc4fc111b22492bc422c59d4af809d2e91b28ce90b1616958c",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:03:00.016Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

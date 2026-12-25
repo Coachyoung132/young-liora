@@ -616,5 +616,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "petergoodnewsemmanson27@gmail.com": {
+    "fullName": "Peter Goodnews",
+    "email": "petergoodnewsemmanson27@gmail.com",
+    "country": "NG",
+    "phone": "08129626534",
+    "passwordSalt": "306e02d2847148b04c6e08eb4226dcd0",
+    "passwordHash": "6f6c0c6477edb53c9b9498b5929256e609976295b18afce18de6faf5b2a9b84687b84d9806a4ddee9667b960a7edd131238b24a19d1ab0376fe414b6bb9b9a09",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:05:17.580Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

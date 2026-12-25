@@ -898,5 +898,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "muhammadameerib090@gmail.com": {
+    "fullName": "Muhammad ameer",
+    "email": "muhammadameerib090@gmail.com",
+    "country": "NG",
+    "phone": "09131904890",
+    "passwordSalt": "24c8b7f44031f5ecf92f2dafa475479f",
+    "passwordHash": "7dbffc12bb19429758d807d78327af6e25fb9ac2713f47f022fd92de9b1ee3523b57f1c1a448d59ea427f3eccfb0b03734028e80726bb18102654019842cf813",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:25:04.380Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -361,5 +361,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "martinstreasure88@gmail.com": {
+    "fullName": "Treasure Martins",
+    "email": "martinstreasure88@gmail.com",
+    "country": "NG",
+    "phone": "09075374414",
+    "passwordSalt": "b8a3ae567c445064f57afa615b548044",
+    "passwordHash": "ca4934d65d385dc2d874bca2d696753e68d7f2f621a7925400a8dba43b28bf328f52abd7e1a378535060bc9d6d71d00b93d02cb63e750e7ee85c27a67a0d9f94",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:17.087Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

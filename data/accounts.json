@@ -993,5 +993,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "em2244848@gmail.com": {
+    "fullName": "Monday Emmanuel",
+    "email": "em2244848@gmail.com",
+    "country": "NG",
+    "phone": "08165258892",
+    "passwordSalt": "51f1bba44c54276766075e05c3e99f64",
+    "passwordHash": "0415080aeaa1ce54b8940163577cd53e94ed74fafed9753610babc88847e4e2068aa469b9c5e0df6f829e60cbf0ddbdd104a9550675983c637efc3b230a4b639",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:30:32.300Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

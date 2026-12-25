@@ -684,5 +684,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "aguesther281@gmail.com": {
+    "fullName": "Agu Esther",
+    "email": "aguesther281@gmail.com",
+    "country": "NG",
+    "phone": "09122978703",
+    "passwordSalt": "2cefc5713950145b5acf98917205fe65",
+    "passwordHash": "95b42a793afc07186ce943c3d9914528c2bad0f07a679a9ddf39a52a8e5ff230c1506ead5bf740565bf42da12e89e22f85cf88231c24cb56e2507bae8e128705",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:07:34.728Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -378,5 +378,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "rachaelipadeola16@gmail.com": {
+    "fullName": "Ipadeola Racheal",
+    "email": "rachaelipadeola16@gmail.com",
+    "country": "NG",
+    "phone": "08065304357",
+    "passwordSalt": "c56e662e5993f944f5e7fba7f5790c8b",
+    "passwordHash": "25c33e42b9841cc19f6bdcefb5d39908b042d50607e8552adc8020b5b4fb25247a8dc6bea335d906f940b01f75bd6272f0d668594382ad16e3fc65e7c2e8922c",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:37.233Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

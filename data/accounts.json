@@ -225,5 +225,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "morenikejilabake780@gmail.com": {
+    "fullName": "Alaka Azeezat",
+    "email": "morenikejilabake780@gmail.com",
+    "country": "NG",
+    "phone": "07013723495",
+    "passwordSalt": "6b3621582b0972e33cda87fbd051695f",
+    "passwordHash": "b510c7ced3e3c8c364e681becfe2ca082f1bc3941ca0a5904db786fff13379848acfa38a14904bc98c209bcd605e6727eb9dcdac497c8cc1c499f1451f9c749b",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:00:39.808Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

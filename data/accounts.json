@@ -1190,5 +1190,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "agbiayomide506@gmail.com": {
+    "fullName": "AYOMIDE AGBI",
+    "email": "agbiayomide506@gmail.com",
+    "country": "NG",
+    "phone": "07037956223",
+    "passwordSalt": "01a99b9a21fadc856034567e18bb123e",
+    "passwordHash": "1a915b9543bb5c8d7bc250be445c9245b615349d8cfe12f58965e09ebd7b19bcf0b4e836249d1574ca9ff9f162d1ec7f3e4c071eaa38041903d75e96dc820e08",
+    "profileImage": "",
+    "createdAt": "2026-12-25T20:11:15.429Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -942,5 +942,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "olayinkahannahnifemi@gmail.com": {
+    "fullName": "Olorunwa Olayinka Hannah",
+    "email": "olayinkahannahnifemi@gmail.com",
+    "country": "NG",
+    "phone": "08133481396",
+    "passwordSalt": "244f5f7478d4ee71ab0e15edf98b30d4",
+    "passwordHash": "07ca513ea018f938d39671ffd73a03f3a5f1227c8c832303bab2349a65fc84ff10a5365baa6e3598f8566efc58c40462aa596e8e5adb30e7d48d550e6062a347",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:26:20.519Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

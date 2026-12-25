@@ -1095,5 +1095,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "yunussulaimonn8@gmail.com": {
+    "fullName": "Sulaimon Yunus Olaitan",
+    "email": "yunussulaimonn8@gmail.com",
+    "country": "NG",
+    "phone": "08138365323",
+    "passwordSalt": "f5cc32e0dd7ef7033d0c3de38ff2db50",
+    "passwordHash": "544fa9cff657c451580b2757d727fbf754078f6596b62affbb13d2f93a2973b24eab9edb10d34c44f78186843e2b60f3fd25027ac0f61fe3c90768270403c8b7",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:52:53.518Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

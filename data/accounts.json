@@ -446,5 +446,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "awwalmoruf2020@gmail.com": {
+    "fullName": "ABDULMORUF AWWAL TUNDE",
+    "email": "awwalmoruf2020@gmail.com",
+    "country": "NG",
+    "phone": "09061941123",
+    "passwordSalt": "e20b090b7110c633cb65e4e8ddb3af42",
+    "passwordHash": "831232d266f0b8562739c59e3c8f580708882d9941274dab45ee0c83060d349ea29c463b08e77eb2fc5a7f0ea37229e63464c0974a21d30e84625e0ce5fc330d",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:02:09.485Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

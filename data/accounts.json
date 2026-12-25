@@ -752,5 +752,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "treasurennenna98@gmail.com": {
+    "fullName": "Abia treasure nnenna",
+    "email": "treasurennenna98@gmail.com",
+    "country": "NG",
+    "phone": "09138167865",
+    "passwordSalt": "a28d12f762107ed67d88a64cc5a4e217",
+    "passwordHash": "3b4876cc8ac7cac846423ecd2bed664e4fa0de7718719be9faef8bd3cbb5de2064af2fb105db524a60699efce82c789eea2e85601331bc3160e48cc28711b411",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:08:40.575Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

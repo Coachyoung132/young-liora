@@ -514,5 +514,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "marijdidhdhs@gmail.com": {
+    "fullName": "Shuaibu maryam omale",
+    "email": "marijdidhdhs@gmail.com",
+    "country": "NG",
+    "phone": "09021171289",
+    "passwordSalt": "8b07e5d19e6e3668730f419532c705bf",
+    "passwordHash": "7cde1dbe84c4dc27fbb91090f902c74699cad2c75aa3eb79b8533a92e984babc9b1fb819a3f17f01c544959ce973beb987815bf259c5519d83c8b78de1e4a0df",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:02:50.813Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

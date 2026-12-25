@@ -1173,5 +1173,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "adisaifeoluwaadeoye@gmail.com": {
+    "fullName": "Adisa Ifeoluwa adeoye",
+    "email": "adisaifeoluwaadeoye@gmail.com",
+    "country": "NG",
+    "phone": "08038296878",
+    "passwordSalt": "0668af913526ad4d2c973b3962c23187",
+    "passwordHash": "0ae84fab5c84f15c3c07a83e06795a0fcefdb283987c7e04a215682d1479e243a9ddb8e4d08a6e6ea1e8063eaee230f5743ccd5da7d196e3bdfacc148ce6fe5c",
+    "profileImage": "",
+    "createdAt": "2026-12-25T20:00:37.757Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

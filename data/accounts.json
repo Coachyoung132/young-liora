@@ -582,5 +582,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "enioladara23@gmail.com": {
+    "fullName": "ENIOLA DARASIMI",
+    "email": "enioladara23@gmail.com",
+    "country": "NG",
+    "phone": "09166494255",
+    "passwordSalt": "901c93193d05aeddec8afb31a04c55c7",
+    "passwordHash": "2d2b6d184ae4173309a89fbfad429a904772a35a771cb4330105a1a5cea68b000c9a7fcfa8a3a2de3903e9458fa15c6cc106ef60f761acb55f1d87186babf3c1",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:04:16.579Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

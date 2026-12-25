@@ -310,5 +310,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "oloriolowo10@gmail.com": {
+    "fullName": "Ibrahim suliat",
+    "email": "oloriolowo10@gmail.com",
+    "country": "NG",
+    "phone": "08107110641",
+    "passwordSalt": "37412087663beb4773c5ff580d125d15",
+    "passwordHash": "1b9d3df8d7729670fcf73964175f6c83416074f8c09a40f07f795f517722063a4fcc02af1e4d0fe93fa3dd9ed496b3447bcf1d07bbfda9308c72dd094f925928",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:07.106Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

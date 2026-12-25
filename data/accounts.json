@@ -412,5 +412,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ayodejirofiyat8@gmail.com": {
+    "fullName": "Ayodeji Rofiyat Damilola",
+    "email": "ayodejirofiyat8@gmail.com",
+    "country": "NG",
+    "phone": "08163481897",
+    "passwordSalt": "6c832a9fc707eda760b45b8170be9bbc",
+    "passwordHash": "3e7cc0029019ed64861c73777ed784b3df1c6f00bd2fd8376923746d21f081bdf82532825b015255369cc0bb43b7dbc55063bc00353c3a2f88b1c66c6db965a9",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:42.114Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

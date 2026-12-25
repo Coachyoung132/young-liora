@@ -174,5 +174,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "oseninife@gmail.com": {
+    "fullName": "OLAMILEKAN NIFEMI OSENI",
+    "email": "oseninife@gmail.com",
+    "country": "NG",
+    "phone": "07067748669",
+    "passwordSalt": "0329243a12528988d125d549f73eb1ea",
+    "passwordHash": "a6ffc3ef17ee09c2cf9ac9ab897c459b6fcd9bf30d43f51537b00b0f9ff3a980ec004e5bc59a119bbfd52aae263a804b38356ff7b2f5edc30d6121f4041f4127",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:00:00.153Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

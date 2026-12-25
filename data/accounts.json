@@ -599,5 +599,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "israelchinedu001@gmail.com": {
+    "fullName": "Ikechukwu Chinedu",
+    "email": "israelchinedu001@gmail.com",
+    "country": "NG",
+    "phone": "07087035732",
+    "passwordSalt": "676da12f2a39dc3c7465f69c98a6d33e",
+    "passwordHash": "ceef7ffd30ff04069aa73e82b5efe1051b969c5426c4c399a85e8b04cf8eec431dcd8c78b83e5256d34e122fefff67b992f277bf38cd20c2eda9d0c98afc1116",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:04:53.338Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

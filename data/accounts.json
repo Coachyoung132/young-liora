@@ -1129,5 +1129,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "mhembeuterichin@gmail.com": {
+    "fullName": "Ichin kelvin",
+    "email": "mhembeuterichin@gmail.com",
+    "country": "NG",
+    "phone": "09026993576",
+    "passwordSalt": "a876fb166b136b9dbb08896d26b2a49c",
+    "passwordHash": "bcef31ec709171d0780714d2561557debbc39c740d29df5cca1f453e6b27d18b9b5d6a2a1718c4a8902a6938b914410dc02e3f3b67b11390100b244e1a505c9f",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:53:49.885Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

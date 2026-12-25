@@ -344,5 +344,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "fridayotitifavour@gmail.com": {
+    "fullName": "Favour Friday Otiti",
+    "email": "fridayotitifavour@gmail.com",
+    "country": "NG",
+    "phone": "08061683016",
+    "passwordSalt": "5882a2cc81bfe4fd994df7aae97d4b71",
+    "passwordHash": "4381b56855b34a3a73ed9947d1012820f60cff02cadd4950dae4c75cf551e0f4289c14ab4d38f8045f301ef920ad14f84b30d4ed5f5cbe9426f9ff1ff539d483",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:14.319Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

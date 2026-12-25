@@ -242,5 +242,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "martinsglory13@gmail.com": {
+    "fullName": "Martins blessing",
+    "email": "martinsglory13@gmail.com",
+    "country": "NG",
+    "phone": "08166015927",
+    "passwordSalt": "940449c98297c80a3c419c08e3677daa",
+    "passwordHash": "5532351e460a90853ec2e05a2969c7eb81058b0444e15f38fc706ef8bda6871710f04f928ba6ce47a7fb9389b5f18a885b3bce5e2b47b8fe11699bdb39d2c145",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:00:41.635Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -667,5 +667,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "purityjarikre7@gmail.com": {
+    "fullName": "Jarikre purity",
+    "email": "purityjarikre7@gmail.com",
+    "country": "NG",
+    "phone": "09017570811",
+    "passwordSalt": "20126f1f16c22e037489d1178a270ca4",
+    "passwordHash": "fb30d61d5209c4aa4bea9e18fff0e6028e4557aae9088d7cb1a89528d4a8df9d5621587775063398bd2eb91094865cc0d633540c3c093eff92cab2122e280884",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:07:20.198Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

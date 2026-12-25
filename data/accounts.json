@@ -140,5 +140,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "justusiheanacho209@gmail.com": {
+    "fullName": "Iheanacho justus",
+    "email": "justusiheanacho209@gmail.com",
+    "country": "NG",
+    "phone": "07035578299",
+    "passwordSalt": "79fc8619197d08b0a35237bdfb437273",
+    "passwordHash": "6a7d83d33033aca0a6e946c269c8c91e2d67aa325684dcf99fb3a1161ec264822082378399b088a35f7303d740f10e5c624fd3b1a64b6e844447093eec0068ff",
+    "profileImage": "",
+    "createdAt": "2026-12-25T18:59:47.448Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

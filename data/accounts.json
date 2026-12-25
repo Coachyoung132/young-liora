@@ -395,5 +395,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ambalikhalid5@gmail.com": {
+    "fullName": "Ambali Khalid",
+    "email": "ambalikhalid5@gmail.com",
+    "country": "NG",
+    "phone": "08062597753",
+    "passwordSalt": "ffead90f7efc7fb59db47437ac92fbb5",
+    "passwordHash": "3d1cffadd3a58b205687e44cc2a8faba70e0bd3b62be54d924ce0c65edd8fdc1791eb201116a7e0c7a7b498f4de11d28d23e77d61064037bbc1e7df212049676",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:01:38.409Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

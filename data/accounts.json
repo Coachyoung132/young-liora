@@ -1156,5 +1156,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "anikechinemerem1@gmail.com": {
+    "fullName": "Anike chinemerem philip",
+    "email": "anikechinemerem1@gmail.com",
+    "country": "NG",
+    "phone": "08164974457",
+    "passwordSalt": "dc308054481f7d3e83b07334ec929f84",
+    "passwordHash": "0e9a4d577dea3e8f3f6989f197abdb48a75bc7f49b52e56590ab2feb110ba2d156613916beb3c197f66809f82ab7d5aa679230536cc57dd643bc9902122a7f70",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:59:38.529Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

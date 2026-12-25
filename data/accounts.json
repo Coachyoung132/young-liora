@@ -976,5 +976,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "fathiaeniola579@gmail.com": {
+    "fullName": "Ojo fathia eniola",
+    "email": "fathiaeniola579@gmail.com",
+    "country": "NG",
+    "phone": "09129061920",
+    "passwordSalt": "d75d7efed17cb3d32d183791bc7fd996",
+    "passwordHash": "3a6023eef9e5a0aae49176598acd06f3c16dddfa88e8c2df7a17a893a7581cea1c8dcbb4f74be749d85638450c8ae0c66f383cc323848da925e97d470e316280",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:30:15.492Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

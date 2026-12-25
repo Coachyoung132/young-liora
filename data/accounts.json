@@ -915,5 +915,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "miracleabosede336@gmail.com": {
+    "fullName": "Miracle abosede",
+    "email": "miracleabosede336@gmail.com",
+    "country": "NG",
+    "phone": "09120264516",
+    "passwordSalt": "614dafd0830c641a7ec8a4fdc8ab9474",
+    "passwordHash": "26c4ecfe64ccf791b718b76b7285e8750535d742c659fb7e0214b54866a231d2dbc6ce7f953c276e97a192ff3ab9a394a1692f436dc464cc6958aa0204eb71b7",
+    "profileImage": "",
+    "createdAt": "2026-12-25T19:25:12.401Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1292,5 +1292,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "iambetty21@gmail.com": {
+    "fullName": "Betty Charles",
+    "email": "iambetty21@gmail.com",
+    "country": "NG",
+    "phone": "09126514809",
+    "passwordSalt": "76d0ca488e72259ddc80376f511b3db6",
+    "passwordHash": "fd0440bfd706567c6060a22f9d2411710b310f97b0e3ad4f0e8c46e66c1245a74fde1c9e95d7d7b848f3d50a48c4a64a79c337d9f487d2c615111b6fa8d535f3",
+    "profileImage": "",
+    "createdAt": "2026-12-25T22:57:57.328Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

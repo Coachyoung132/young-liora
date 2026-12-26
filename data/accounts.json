@@ -1577,5 +1577,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "messiahidiami@gmail.com": {
+    "fullName": "Idiami Messiah",
+    "email": "messiahidiami@gmail.com",
+    "country": "NG",
+    "phone": "08141195944",
+    "passwordSalt": "8cad81d5368e2ca8a3381c1fb7aca0c1",
+    "passwordHash": "68ff360cb6e02fa27e1a4888cac43165f08ceda54875ce64224638ead706f2188679ababb26842b2b4508a62d25e544bcd3e69dd5cb4be3a86da4157f60069d7",
+    "profileImage": "",
+    "createdAt": "2026-12-26T17:15:07.238Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

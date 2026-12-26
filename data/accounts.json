@@ -1336,5 +1336,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "omotolaarike97@gmail.com": {
+    "fullName": "Omotola faith",
+    "email": "omotolaarike97@gmail.com",
+    "country": "NG",
+    "phone": "08137144186",
+    "passwordSalt": "2c2d178c87b16aaaa182bfcd02d8eb89",
+    "passwordHash": "39fafc659069afd086985718cd03c495c1c31be26a04a4bbc931b734a99fd20f4a78f9e0c039ab20f58509b89048238a836e6b9b733483e8b36e152b83ca5ae0",
+    "profileImage": "",
+    "createdAt": "2026-12-26T05:08:10.092Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1526,5 +1526,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ezekieluyo2@gmail.com": {
+    "fullName": "Ezekiel Uyo",
+    "email": "ezekieluyo2@gmail.com",
+    "country": "NG",
+    "phone": "09037248185",
+    "passwordSalt": "41e7508f2923cae8c740632c97c8b89d",
+    "passwordHash": "79398ec211e7c2f12d7a7ebe1836163d5b97fd0b3746fbd8609f9f82946ca82558053dd0b2b18d72428d36bfb255de5bcf632e40d93cb6db5eba3ff97b14d6e9",
+    "profileImage": "",
+    "createdAt": "2026-12-26T11:48:46.095Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

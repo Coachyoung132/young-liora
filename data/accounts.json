@@ -1431,5 +1431,22 @@
     "activationAmount": 3200,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "akindegafar3@gmail.com": {
+    "fullName": "Gafar Akinde",
+    "email": "akindegafar3@gmail.com",
+    "country": "NG",
+    "phone": "09153721591",
+    "passwordSalt": "012fbae7ae14b42d07d3cdd00284cfdc",
+    "passwordHash": "cb696b9715cc5a2021e05527d424ed96e2329bd20c10771cc6244ec214ce28cab72709bbf42a365c164d7d31b371bb49301e214d01e402c2a538951d255ed42f",
+    "profileImage": "",
+    "createdAt": "2026-12-26T08:01:36.655Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1543,5 +1543,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "tecnospark05p@gmail.com": {
+    "fullName": "Sinister Skye",
+    "email": "tecnospark05p@gmail.com",
+    "country": "NG",
+    "phone": "07049446087",
+    "passwordSalt": "38d2ca7b504914cb1a826e767378d6bb",
+    "passwordHash": "307103b594105b096f074d79fe159fa14408f6fb2b1877a03b70b7c82b2d641c18ed6fe3f27d569441c7b01f59ce19e47b00f93b6da354cf56b61ac8dc4078d2",
+    "profileImage": "",
+    "createdAt": "2026-12-26T13:42:08.829Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

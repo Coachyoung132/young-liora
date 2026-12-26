@@ -1465,5 +1465,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "agabamerit@gmail.com": {
+    "fullName": "Merit Agaba",
+    "email": "agabamerit@gmail.com",
+    "country": "NG",
+    "phone": "08077490128",
+    "passwordSalt": "41742a3787a9f957d1ea1218f3b692a6",
+    "passwordHash": "c88c21a87b3c754562b3143460b97b923d46186b849f252d052f48c7900fa1c54de1957c39ba28fba59ca5c9068141b94667f84ae4abb9544fef21cc1087f7dc",
+    "profileImage": "",
+    "createdAt": "2026-12-26T08:32:47.111Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

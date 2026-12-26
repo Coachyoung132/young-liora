@@ -1509,5 +1509,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "olamikuazeezat@gmail.com": {
+    "fullName": "Semiu Azeezat",
+    "email": "olamikuazeezat@gmail.com",
+    "country": "NG",
+    "phone": "09057970335",
+    "passwordSalt": "f51ffcceff5ae5ba3618f5cdafda060d",
+    "passwordHash": "00480d266e36b32487990d74c8d6ebf924839995b9a5ab280a815ad7af522123a347c6c306a1b7b45b746616f8b193d92c1a82312a9d27e999e59b0aa7e9a472",
+    "profileImage": "",
+    "createdAt": "2026-12-26T09:26:29.255Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

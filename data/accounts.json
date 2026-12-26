@@ -1482,5 +1482,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "emmysax123@gmail.com": {
+    "fullName": "Emmanuel Taiwo",
+    "email": "emmysax123@gmail.com",
+    "country": "NG",
+    "phone": "09152609558",
+    "passwordSalt": "b442ff815eb1660463557d00d15ca353",
+    "passwordHash": "df5b998b77b488fbed16cc4447f6ab3b3030ca165d564e0ecca95f3a0ed3b1ec4e3a295ecfdc3a66ce488f33344f24e7100bec6a55bdb3a5644ebe660b655a7c",
+    "profileImage": "",
+    "createdAt": "2026-12-26T08:39:38.499Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

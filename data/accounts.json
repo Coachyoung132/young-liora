@@ -1560,5 +1560,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "mg7107410@gmail.com": {
+    "fullName": "Miracle Gideon",
+    "email": "mg7107410@gmail.com",
+    "country": "NG",
+    "phone": "09044704765",
+    "passwordSalt": "977dd712ecda19f1e2ac0f1b2d0ca829",
+    "passwordHash": "df8e30cd517e51b96d3063329b63806450af502bfc5e1edeb4a581948e05b9bf02f6794ec22df366344f9667228cf403f81e03b106b512469f17a5d656265908",
+    "profileImage": "",
+    "createdAt": "2026-12-26T16:42:41.386Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

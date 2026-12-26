@@ -1370,5 +1370,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "emmybestie52@gmail.com": {
+    "fullName": "Akpa Sunday",
+    "email": "emmybestie52@gmail.com",
+    "country": "NG",
+    "phone": "08133162273",
+    "passwordSalt": "edf59b2722225a6bc887c1422a3aff76",
+    "passwordHash": "6dac9cd13e1c721591b1ffeb858ad0b93267a32bf29498e5f9624346b1e5d4067959ee70cb8cbac746fb043b644a2ad27d8839209f1ed760be79c4369530e3a4",
+    "profileImage": "",
+    "createdAt": "2026-12-26T06:03:58.192Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

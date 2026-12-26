@@ -1611,5 +1611,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "oludare45@gmail.com": {
+    "fullName": "Oludare stephen",
+    "email": "oludare45@gmail.com",
+    "country": "NG",
+    "phone": "08132589632",
+    "passwordSalt": "892f9bad01d5985f674b7e7a46085bca",
+    "passwordHash": "42006b91989826870f5aec8271576a6cb69919cf756b5b58868876304d47c16e17a8922cd260111f6461c6910c3df5ebde9052027ab7fd5fdab4ab503f00bbc0",
+    "profileImage": "",
+    "createdAt": "2026-12-26T22:08:27.981Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

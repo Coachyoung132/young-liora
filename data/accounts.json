@@ -1319,5 +1319,22 @@
     "activationAmount": 3200,
     "activationMethod": "paga",
     "activationProvider": "movantra"
+  },
+  "dorcasdaniel1983@gmail.com": {
+    "fullName": "Dorcas Daniel",
+    "email": "dorcasdaniel1983@gmail.com",
+    "country": "NG",
+    "phone": "09063284686",
+    "passwordSalt": "413eb1adf143e2bc11ae5371bd217e24",
+    "passwordHash": "ed4dcb979e0071e21a8eecc197340510767fb066dc201c5b4efadd9afd354daee7f87d4d20cf6712742b1a6a318d19dac0a65ef0f56ddcbbf9e4eb425803cad5",
+    "profileImage": "",
+    "createdAt": "2026-12-26T00:18:20.972Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

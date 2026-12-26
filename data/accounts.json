@@ -1387,5 +1387,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "akpasundayakpa@gmail.com": {
+    "fullName": "Akpa Sunday",
+    "email": "akpasundayakpa@gmail.com",
+    "country": "NG",
+    "phone": "08133162273",
+    "passwordSalt": "568c15ebb32654c769d692f8de8ab4ec",
+    "passwordHash": "01d359ff75098268eca6e6e76f61ff646546af6dbd5606bfe7b81152481ca3053eb7ce2321ca89905601a03dc47f2822fd9b08a210c49f3c8dcc88366e9ed058",
+    "profileImage": "",
+    "createdAt": "2026-12-26T06:05:00.587Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1448,5 +1448,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "az.official155@gmail.com": {
+    "fullName": "Abu Sunday",
+    "email": "az.official155@gmail.com",
+    "country": "NG",
+    "phone": "08063304950",
+    "passwordSalt": "57e9e11fb418c4c9f7c923421209eec0",
+    "passwordHash": "f3a766a27d38114cc4c5b20b81849141defd0a5c29cd1e6fa0b58e060ab48e321081f2e598b0e6249acea61af8929bca891dfeb70137ab8191d8587749f9fca5",
+    "profileImage": "",
+    "createdAt": "2026-12-26T08:01:50.279Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

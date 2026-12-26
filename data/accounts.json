@@ -1594,5 +1594,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "omowumiomolara420@gmail.com": {
+    "fullName": "Bunny bunva",
+    "email": "omowumiomolara420@gmail.com",
+    "country": "NG",
+    "phone": "80000000000",
+    "passwordSalt": "5c7d8924c45ab2785a7b254cb976171d",
+    "passwordHash": "b51adf0d62925826893706cb14b288705759344593655a45e3b1d375ee5efa689f0a0d940620b086d8bec24abc96c4301f7f8ef887a4001a51329627555ba34f",
+    "profileImage": "",
+    "createdAt": "2026-12-26T20:18:48.014Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

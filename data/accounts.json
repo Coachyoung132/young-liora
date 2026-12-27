@@ -1662,5 +1662,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "zahraddeensulaiman51@gmail.com": {
+    "fullName": "Zahraddeen sulaiman",
+    "email": "zahraddeensulaiman51@gmail.com",
+    "country": "NG",
+    "phone": "08068079411",
+    "passwordSalt": "75c4743bebe32bee1b91440a0cb7875d",
+    "passwordHash": "3737aac9d4f225b5978779028c181242276fd4b1701605d3688ded7fa5f6ab38e875b764d661cf364999f06dbcd29085a76feb1797d7178e6a9395242302bd7c",
+    "profileImage": "",
+    "createdAt": "2026-12-27T20:27:34.044Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

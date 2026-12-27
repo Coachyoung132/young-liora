@@ -1645,5 +1645,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "lugardgoldstein@gmail.com": {
+    "fullName": "lugard goldstein",
+    "email": "lugardgoldstein@gmail.com",
+    "country": "NG",
+    "phone": "07049307432",
+    "passwordSalt": "b93210c81a5c99ad6216e7777d293177",
+    "passwordHash": "4cc6f7b9eaf647d50dd38d5f76d3c18d771897cec033279067092d479f0f5597fda9a2c4aff7db6bded75b7038ed87e6e35bc8438dbab65969b099df12f22a55",
+    "profileImage": "",
+    "createdAt": "2026-12-27T19:33:42.829Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

@@ -1689,5 +1689,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "ifeomamaduka29@gmail.com": {
+    "fullName": "Somadina Emmanuel Maduka",
+    "email": "ifeomamaduka29@gmail.com",
+    "country": "NG",
+    "phone": "08169675980",
+    "passwordSalt": "e7fddf37c8bc4470661393ca1e9b92c0",
+    "passwordHash": "367d8017a7dbb8e06d2df4c5403f70ad8f25efb849bb9f4e4e8b429d540e16d2eb9d3bd8bfdfd0b2b1b9827b0c7dae0622323ed0ea007e6a1e44154f4ecfa253",
+    "profileImage": "",
+    "createdAt": "2026-12-29T09:14:15.676Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

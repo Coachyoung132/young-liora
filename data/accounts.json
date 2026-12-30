@@ -1706,5 +1706,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "osan2moses@gmail.com": {
+    "fullName": "Osan Moses Demoteide",
+    "email": "osan2moses@gmail.com",
+    "country": "NG",
+    "phone": "08106964191",
+    "passwordSalt": "0edd658f0bf54c594aec8bc660dcaefa",
+    "passwordHash": "c98ea775a9cdcad7dbeb25de59e2aa194877996a4e2d5d08fcd4212e0dbfe9f18ee2897c840f902160628d95cc9cb4f09567871bd3073f905f8dd3abbb6c316a",
+    "profileImage": "",
+    "createdAt": "2026-12-30T18:25:20.714Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

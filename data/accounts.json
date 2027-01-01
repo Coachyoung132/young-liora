@@ -1740,5 +1740,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "mabeltony222@gmail.com": {
+    "fullName": "Ehi Mabel",
+    "email": "mabeltony222@gmail.com",
+    "country": "NG",
+    "phone": "08051103094",
+    "passwordSalt": "ccf246fde560db766c3c24f258685d2a",
+    "passwordHash": "eaf500d12e4267a41a223f5f966d720b41ab054814c2e124daea3f3c9dd4d9968d3da58acb2b8ad979b8756106bc0f08158bf92f75b9d011ab3bbd240e02ca76",
+    "profileImage": "",
+    "createdAt": "2027-01-01T13:37:14.323Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }

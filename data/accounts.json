@@ -1723,5 +1723,22 @@
     "activation_status": "inactive",
     "accountStatus": "inactive",
     "account_status": "inactive"
+  },
+  "olaleyemuiz75@gmail.com": {
+    "fullName": "Abiodun muiz",
+    "email": "olaleyemuiz75@gmail.com",
+    "country": "NG",
+    "phone": "81112818249",
+    "passwordSalt": "57ec7428bed17dd4698b00c374cd1931",
+    "passwordHash": "7d28f6c9561a8c212fa10bef16e50eecac325616a373b644f8783bed5bb5abe06fc9f8aa0a4710e92193b031dab360f2a43341a80830ea5247e8ee816f71f409",
+    "profileImage": "",
+    "createdAt": "2027-01-01T07:57:57.800Z",
+    "activated": false,
+    "isActivated": false,
+    "is_activated": false,
+    "activationStatus": "inactive",
+    "activation_status": "inactive",
+    "accountStatus": "inactive",
+    "account_status": "inactive"
   }
 }
